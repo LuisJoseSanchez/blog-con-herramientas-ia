@@ -104,3 +104,23 @@ Crea la primera especificación funcional en `specs/feat-blog-basico.md`, que de
 - Las historias de usuario, el modelo y la lógica previstos.
 - Los criterios de aceptación para considerar completado este primer feature.
 
+## 11. Crea el plan de implementación del blog básico
+
+Crea un plan de implementación en `plans/feat-blog-basico.plan.md`, siguiendo la plantilla de `planning-specs/plan.md`, donde desgloses la spec en pasos y tareas, por ejemplo:
+
+- Inicializar el proyecto Django y la app `blog`.
+- Definir modelos y migraciones.
+- Crear vistas y URLs para listado y detalle de artículos.
+- Crear plantillas para listado y detalle.
+- Añadir formulario y lógica de creación de comentarios.
+- Verificar que se cumplen los criterios de aceptación de la spec.
+
+## 12. Implementa el blog básico siguiendo el plan
+
+Usa la IA (por ejemplo, el agente de “Coder” o el chat de Cursor) para ir ejecutando, paso a paso, las tareas definidas en `plans/feat-blog-basico.plan.md`:
+
+- Inicializa el proyecto Django y la app `blog`.
+- Implementa los modelos, vistas, URLs y plantillas según el `ADD.md`, la spec y el plan.
+- Asegúrate de que se cumplen los criterios de aceptación definidos en `specs/feat-blog-basico.md`.
+
+
